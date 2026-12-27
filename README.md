@@ -7,6 +7,28 @@
   <a href="mailto:abdobb754@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+<!-- AWS certification badges — click a badge to verify it on Credly -->
+<div align="center">
+  <table align="center">
+    <tr>
+      <td align="center" width="250">
+        <a href="https://www.credly.com/badges/63dfc51e-3f49-4bcd-9cd9-88b7e077b5d9/public_url" title="AWS Certified Solutions Architect – Associate · verify on Credly">
+          <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="150" height="150" alt="AWS Certified Solutions Architect – Associate">
+        </a>
+        <br>
+        <sub><b>AWS Solutions Architect – Associate</b></sub>
+      </td>
+      <td align="center" width="250">
+        <a href="https://www.credly.com/badges/73f698b9-d5a2-49ce-8841-6943c23e9106/public_url" title="AWS Certified Cloud Practitioner · verify on Credly">
+          <img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="150" height="150" alt="AWS Certified Cloud Practitioner">
+        </a>
+        <br>
+        <sub><b>AWS Cloud Practitioner</b></sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
 ---
 
 ### 🚀 About me
